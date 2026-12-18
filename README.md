@@ -30,7 +30,7 @@ src/llm_mas/
 └── cli.py
 analysis/        scripts that extract every number, table and data figure of the article
 results/         raw results (results.json), reports and full LLM transcripts (transcripts.jsonl)
-tests/           110 tests (order invariance, paired seeds, monitor, components)
+tests/           112 tests (order invariance, paired seeds, monitor, components)
 ```
 
 ## Installation
