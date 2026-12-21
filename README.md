@@ -1,5 +1,7 @@
 # mas-llm-studies
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25492697.svg)](https://doi.org/10.5281/zenodo.25492697)
+
 Code, data and LLM transcripts for the article
 
 > M. Viana, E. Cirilo, P. Alencar, D. Cowan and C. Lucena,
@@ -71,4 +73,4 @@ The API key goes in `.env` (see `.env.example`).
 
 ## License and citation
 
-Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). Results, reports and LLM transcripts (`results/`) are released under [CC BY 4.0](LICENSE-DATA). To cite this repository, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
+Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). Results, reports and LLM transcripts (`results/`) are released under [CC BY 4.0](LICENSE-DATA). The repository is archived on Zenodo: DOI [10.5281/zenodo.25492697](https://doi.org/10.5281/zenodo.25492697) (all versions; version 1.0.0, submitted with the article, is [10.5281/zenodo.25492698](https://doi.org/10.5281/zenodo.25492698)). To cite it, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).

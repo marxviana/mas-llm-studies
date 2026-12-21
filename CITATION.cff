@@ -4,6 +4,7 @@ title: "mas-llm-studies: code, data and LLM transcripts for 'Do Large Language M
 version: 1.0.0
 date-released: 2026-12-21
 license: MIT
+doi: 10.5281/zenodo.25492697
 repository-code: "https://github.com/marxviana/mas-llm-studies"
 type: software
 authors:
@@ -30,3 +31,10 @@ keywords:
   - norm adaptation
   - calibration
   - simulation
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25492697
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.25492698
+    description: "Version 1.0.0 (submitted with the article)"
