@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "mas-llm-studies: code, data and LLM transcripts for 'Do Large Language Models Improve Adaptive Normative Agents?'"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/marxviana/mas-llm-studies"
+type: software
+authors:
+  - family-names: Viana
+    given-names: Marx
+    orcid: "https://orcid.org/0000-0001-9838-5495"
+    affiliation: "Pontifical Catholic University of Rio de Janeiro"
+  - family-names: Cirilo
+    given-names: Elder
+    affiliation: "Federal University of São João del Rei"
+  - family-names: Alencar
+    given-names: Paulo
+    affiliation: "University of Waterloo"
+  - family-names: Cowan
+    given-names: Donald
+    affiliation: "University of Waterloo"
+  - family-names: Lucena
+    given-names: Carlos
+    affiliation: "Pontifical Catholic University of Rio de Janeiro"
+keywords:
+  - large language models
+  - normative multi-agent systems
+  - norm compliance
+  - norm adaptation
+  - calibration
+  - simulation

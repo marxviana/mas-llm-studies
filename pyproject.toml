@@ -3,6 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
+license = {text = "MIT"}
 name = "llm-mas"
 version = "0.1.0"
 description = "Paired simulations of LLM-based and deterministic components in adaptive normative multi-agent systems (Studies 1-3)."

@@ -1,0 +1,42 @@
+{
+  "title": "mas-llm-studies: code, data and LLM transcripts for \"Do Large Language Models Improve Adaptive Normative Agents?\"",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Viana, Marx",
+      "affiliation": "Pontifical Catholic University of Rio de Janeiro",
+      "orcid": "0000-0001-9838-5495"
+    },
+    {
+      "name": "Cirilo, Elder",
+      "affiliation": "Federal University of São João del Rei"
+    },
+    {
+      "name": "Alencar, Paulo",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Cowan, Donald",
+      "affiliation": "University of Waterloo"
+    },
+    {
+      "name": "Lucena, Carlos",
+      "affiliation": "Pontifical Catholic University of Rio de Janeiro"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "Code, raw results and complete large language model (LLM) transcripts for the article \"Do Large Language Models Improve Adaptive Normative Agents? Norm Adaptation and Norm Compliance in Paired Simulations\" (submitted to IEEE Access). The llm-mas Python platform implements adaptive normative agents whose components can be an LLM or a deterministic counterpart that receives the same information, and contains the three controlled studies of the article (norm adaptation; norm compliance under imperfect enforcement; belief elicitation with an expected-value rule), with scripts that reproduce every table and data figure. Source code is licensed under MIT; data and transcripts in results/ under CC BY 4.0 (see LICENSE-DATA).",
+  "keywords": [
+    "large language models",
+    "normative multi-agent systems",
+    "norm compliance",
+    "norm adaptation",
+    "enforcement",
+    "calibration",
+    "simulation",
+    "MAPE-K"
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}

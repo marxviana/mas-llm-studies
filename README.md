@@ -68,3 +68,7 @@ The LLM runs used `claude-opus-5-5` with effort `low` and seeds 0, 1 and 2. Use 
 The `phase2-llm` run stopped at its US$ 16 cap before its ninth run. That run (seed 2, p = 1.0) was completed separately in `phase2-llm-s2p1`.
 
 The API key goes in `.env` (see `.env.example`).
+
+## License and citation
+
+Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). Results, reports and LLM transcripts (`results/`) are released under [CC BY 4.0](LICENSE-DATA). To cite this repository, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
