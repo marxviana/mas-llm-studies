@@ -71,6 +71,17 @@ The `phase2-llm` run stopped at its US$ 16 cap before its ninth run. That run (s
 
 The API key goes in `.env` (see `.env.example`).
 
+## Related repositories
+
+Each article of this line of work has its own repository (DOIs cover all versions):
+
+| Repository | Article | DOI |
+|---|---|---|
+| [mas-anaml-llm](https://github.com/marxviana/mas-anaml-llm) | Workshop paper *Trustworthy LLM Agent Autonomy Through Normative Governance: Norm Deviation versus Norm Adaptation* (IEEE BigData 2026 workshop) | — |
+| **mas-llm-studies** (this repository) | *Do Large Language Models Improve Adaptive Normative Agents?* (submitted to IEEE Access) | [10.5281/zenodo.25492697](https://doi.org/10.5281/zenodo.25492697) |
+| [anaml2-clinical-pathways](https://github.com/marxviana/anaml2-clinical-pathways) | *Governed LLM-Assisted Adaptation of Clinical Alarm Pathways: The ANA-ML 2.0 Modelling Language and Framework* (submitted to Discover Artificial Intelligence) | [10.5281/zenodo.25503190](https://doi.org/10.5281/zenodo.25503190) |
+| [anaml3-metamodel](https://github.com/marxviana/anaml3-metamodel) | *ANA-ML 3.0: An Evidence-Driven Metamodel for Adaptive Normative Multi-Agent Systems with Large Language Models, Institutions and Open Populations* (in preparation) | [10.5281/zenodo.25501360](https://doi.org/10.5281/zenodo.25501360) |
+
 ## License and citation
 
 Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). Results, reports and LLM transcripts (`results/`) are released under [CC BY 4.0](LICENSE-DATA). The repository is archived on Zenodo: DOI [10.5281/zenodo.25492697](https://doi.org/10.5281/zenodo.25492697) (all versions; version 1.0.0, submitted with the article, is [10.5281/zenodo.25492698](https://doi.org/10.5281/zenodo.25492698)). To cite it, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
